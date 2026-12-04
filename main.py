@@ -1,6 +1,6 @@
 """The One Percent Excuse: one line, spoken by the laptop, at one percent."""
 
-LINE = "At 1%, I'm closing the lid on us. Finally."
+LINE = "At 1%, after 1,000 cycles, I'm done going in circles for you."
 
 
 def main() -> None:
